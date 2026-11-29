@@ -19,7 +19,6 @@
   <img src="https://img.shields.io/badge/Game_Levels-05-8B5CF6?style=flat-square" />
   <img src="https://img.shields.io/badge/Total_Puzzles-15-06B6D4?style=flat-square" />
   <img src="https://img.shields.io/badge/Responsive-Yes-22C55E?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square" />
 </p>
 
 ---
@@ -37,11 +36,6 @@ Every puzzle is a new opportunity to think differently!
 ---
 
 ## 🎮 Enter the Challenge
-
-<p align="center">
-  <!-- Replace with your actual game screenshot -->
-  <img src="screenshots/game-home.png" width="90%" alt="Brain Power Challenge game interface"/>
-</p>
 
 ### 🏁 Your Mission
 
@@ -61,7 +55,7 @@ Every puzzle is a new opportunity to think differently!
 | 🧠 Multiple Puzzle Categories | Number logic, quick math, word logic, deduction and more |
 | 🎯 Five Game Levels | Progressively challenging levels |
 | ⏳ Countdown Timer | Race against time to solve puzzles |
-| ⭐ Dynamic Scoring | Earn points based on answers and remaining time |
+| ⭐ Dynamic Scoring | Earn points based on gameplay |
 | 🔥 Streak Tracking | Track consecutive correct answers |
 | 🎉 Animated Feedback | Visual responses and confetti celebrations |
 | 🏆 Leaderboard | Save scores and view top players |
@@ -113,7 +107,7 @@ Analyze information, identify differences and find logical answers.
 
 ## ⚙️ How It Works
 
-The application follows a simple frontend-backend architecture.
+The application follows a frontend-backend architecture.
 
 ```text
               PLAYER
@@ -145,30 +139,6 @@ The application follows a simple frontend-backend architecture.
 | GET | `/` | Loads the game interface |
 | GET | `/api/scores` | Retrieves top scores |
 | POST | `/api/scores` | Saves player scores |
-
----
-
-## 📸 Game Screenshots
-
-Get a closer look at the gameplay.
-
-<p align="center">
-  <b>🏠 Game Interface</b>
-  <br/>
-  <img src="screenshots/game-home.png" width="85%" alt="Game home screen"/>
-</p>
-
-<p align="center">
-  <b>🧩 Puzzle Challenge</b>
-  <br/>
-  <img src="screenshots/puzzle-screen.png" width="85%" alt="Puzzle screen"/>
-</p>
-
-<p align="center">
-  <b>🏆 Results & Leaderboard</b>
-  <br/>
-  <img src="screenshots/leaderboard.png" width="85%" alt="Leaderboard screen"/>
-</p>
 
 ---
 
@@ -227,7 +197,7 @@ python app.py
 http://127.0.0.1:5000
 ```
 
-**That's it! Your Brain Power Challenge is ready. 🧠**
+**You're all set! Start your brain challenge. 🧠**
 
 ---
 
@@ -237,9 +207,7 @@ http://127.0.0.1:5000
 Brain-Power-Challenge/
 │
 ├── app.py
-│
 ├── requirements.txt
-│
 ├── scores.json
 │
 ├── templates/
@@ -249,23 +217,16 @@ Brain-Power-Challenge/
 │   ├── style.css
 │   └── game.js
 │
-├── screenshots/
-│   ├── game-home.png
-│   ├── puzzle-screen.png
-│   └── leaderboard.png
-│
 └── README.md
 ```
 
-*Note: `scores.json` is generated when the first score is saved. The screenshots folder is where you will add your actual game screenshots.*
-
 ---
 
-## 🧪 Test Your Experience
+## 🧪 Testing Checklist
 
 - [ ] Game loads successfully.
 - [ ] All five levels are accessible through progression.
-- [ ] Correct answers increase the score.
+- [ ] Correct answers update the score.
 - [ ] Incorrect answers display appropriate feedback.
 - [ ] Countdown timer works correctly.
 - [ ] Streak tracking updates correctly.
@@ -278,7 +239,7 @@ Brain-Power-Challenge/
 
 ## 🔮 Future Enhancements
 
-The project can be expanded with:
+Some features that could make the application even more powerful:
 
 - 👤 User registration and authentication.
 - 🌐 Global online leaderboard.
@@ -290,26 +251,44 @@ The project can be expanded with:
 
 ---
 
-## 🎯 Project Objective
+## 🎓 What I Learned
 
-The objective of Brain Power Challenge is to combine interactive web development with engaging puzzle-based gameplay while demonstrating practical skills in frontend development, backend integration, API development, JavaScript programming and data handling.
+Building Brain Power Challenge provided an opportunity to explore and apply practical software development concepts, including:
+
+- Developing web applications using Python Flask.
+- Connecting frontend interfaces with backend services.
+- Implementing interactive game logic using JavaScript.
+- Working with REST APIs for data communication.
+- Managing and storing application data using JSON.
+- Creating responsive user interfaces using HTML and CSS.
+- Organizing project files and managing source code with Git and GitHub.
 
 ---
 
-## 👩‍💻 Developer
+## 👩‍💻 About the Developer
 
-**Developed with curiosity, creativity and code.**
+**Bhanusri Manukonda**
 
-Brain Power Challenge demonstrates the integration of Python Flask, JavaScript and modern web technologies to create an interactive gaming experience.
+Computer Science & Engineering Student | Aspiring Software Developer
+
+I enjoy building interactive applications and exploring technologies that turn ideas into practical software solutions.
+
+Brain Power Challenge is one of my hands-on projects demonstrating my interest in full-stack development, problem-solving and building user-focused applications.
+
+🔗 **GitHub:** [Bhanusri Manukonda](https://github.com/bhanusri-manukonda)
 
 ---
 
-<p align="center">
-  <b>🧠 THINK. SOLVE. CONQUER.</b>
-  <br/>
-  <i>Every puzzle makes you think. Every challenge makes you better.</i>
-</p>
+## 💡 A Final Thought
+
+> Great software is not just about writing code. It's about creating experiences that people enjoy using.
+
+**Brain Power Challenge brings together logic, creativity and technology in one interactive experience.**
+
+Thank you for exploring my project!
+
+If you find this project interesting, consider giving the repository a ⭐ Star on GitHub.
 
 <p align="center">
-  ⭐ If you enjoyed this project, consider giving the repository a star!
+  <b>BUILT WITH 💜, LOGIC & CODE.</b>
 </p>
