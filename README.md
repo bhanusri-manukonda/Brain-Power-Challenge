@@ -269,11 +269,50 @@ Building Brain Power Challenge provided an opportunity to explore and apply prac
 
 **Bhanusri Manukonda**
 
-Computer Science & Engineering Student | Aspiring Software Developer
+## 👩‍💻 About the Developer
 
-I enjoy building interactive applications and exploring technologies that turn ideas into practical software solutions.
+**Bhanusri Manukonda**  
+Computer Science & Engineering Student | Aspiring Python & Full Stack Developer
 
-Brain Power Challenge is one of my hands-on projects demonstrating my interest in full-stack development, problem-solving and building user-focused applications.
+I am a Computer Science student passionate about Python programming, web development, and building interactive applications. I enjoy transforming ideas into practical software solutions while continuously strengthening my programming and problem-solving skills.
+
+### 💻 Technical Skills & Knowledge
+
+| Technology | Skills & Knowledge |
+|---|---|
+| 🐍 Python | Programming fundamentals, functions, data structures, file handling, JSON handling and application logic |
+| ⚙️ Flask | Building web applications, routing, REST API development and handling HTTP requests and responses |
+| 🌐 HTML5 | Web page structure, semantic elements and forms |
+| 🎨 CSS3 | Styling, layouts, animations and responsive design |
+| ⚡ JavaScript | DOM manipulation, event handling, functions, arrays, objects, timers and interactive game logic |
+| 📦 JSON | Data serialization, reading, writing and local data storage |
+| 🔧 Git & GitHub | Version control, repository management, commits and pushing projects |
+
+### 🚀 What I Applied in This Project
+
+While developing Brain Power Challenge, I worked on:
+
+- Implementing backend functionality using Python and Flask.
+- Developing REST API endpoints for score submission and leaderboard retrieval.
+- Handling player data, input validation and JSON-based score storage.
+- Building interactive gameplay using JavaScript.
+- Implementing countdown timers, scoring systems, streak tracking and level progression.
+- Designing a responsive interface using HTML5 and CSS3.
+- Managing project source code using Git and GitHub.
+
+### 🎯 My Career Focus
+
+I am continuously improving my Python programming, Data Structures & Algorithms, problem-solving abilities and full-stack development knowledge.
+
+My goal is to build practical, scalable applications and grow as a Software Developer.
+
+🔗 **GitHub:** [bhanusri-manukonda](https://github.com/bhanusri-manukonda)
+
+---
+
+<p align="center">
+  <b>Learning continuously. Building practically. Growing through code. 💜</b>
+</p>
 
 🔗 **GitHub:** [Bhanusri Manukonda](https://github.com/bhanusri-manukonda)
 
