@@ -265,9 +265,6 @@ Building Brain Power Challenge provided an opportunity to explore and apply prac
 
 ---
 
-## 👩‍💻 About the Developer
-
-**Bhanusri Manukonda**
 
 ## 👩‍💻 About the Developer
 
@@ -306,7 +303,6 @@ I am continuously improving my Python programming, Data Structures & Algorithms,
 
 My goal is to build practical, scalable applications and grow as a Software Developer.
 
-🔗 **GitHub:** [bhanusri-manukonda](https://github.com/bhanusri-manukonda)
 
 ---
 
